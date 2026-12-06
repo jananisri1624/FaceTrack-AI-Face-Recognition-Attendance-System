@@ -23,6 +23,12 @@
 
 **FaceTrack AI** simplifies traditional attendance management through real-time facial recognition technology. Designed as a full-stack commercial-grade SaaS platform, it automates biometric enrollment, live webcam recognition, duplicate-prevented attendance recording, executive analytics, and multi-format reporting while encrypting biometric templates at rest.
 
+## Demo Video
+
+> Watch the end-to-end walkthrough of FaceTrack AI (login, executive dashboard, live face recognition, student management, attendance logs, and report exports):
+>
+> **[Watch Demo Video (MP4)](docs/assets/demo.mp4)**
+
 ## Key Features
 
 - **Face Detection & Recognition:** OpenCV Haar face/eye detection with DeepFace (`Facenet512`) and OpenCV HOG descriptor fallback.
