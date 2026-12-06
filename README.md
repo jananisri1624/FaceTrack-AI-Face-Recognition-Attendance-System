@@ -25,9 +25,9 @@
 
 ## Demo Video
 
-> Watch the end-to-end walkthrough of FaceTrack AI (login, executive dashboard, live face recognition, student management, attendance logs, and report exports):
->
-> **[Watch Demo Video (MP4)](docs/assets/demo.mp4)**
+Watch the end-to-end walkthrough of FaceTrack AI (login, executive dashboard, live face recognition, student management, attendance logs, and report exports):
+
+https://github.com/jananisri1624/FaceTrack-AI-Face-Recognition-Attendance-System/raw/main/docs/assets/demo.mp4
 
 ## Key Features
 
